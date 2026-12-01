@@ -1,4 +1,4 @@
--- MIDTERM PROJECT: SUBSCRIPTION APP ANALYSIS
+-- SUBSCRIPTION APP ANALYSIS
 -- 02_users_funnel.sql
 
 -- 01. USER OVERVIEW: registered, paying and non-paying users

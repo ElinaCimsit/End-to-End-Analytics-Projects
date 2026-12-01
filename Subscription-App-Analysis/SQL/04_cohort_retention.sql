@@ -1,4 +1,4 @@
--- MIDTERM PROJECT: SUBSCRIPTION APP ANALYSIS
+-- SUBSCRIPTION APP ANALYSIS
 -- 04_cohort_retention.sql
 
 -- 01. COHORT RETENTION: paying users by signup cohort and month since signup

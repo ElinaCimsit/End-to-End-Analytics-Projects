@@ -1,4 +1,4 @@
--- MIDTERM PROJECT: SUBSCRIPTION APP ANALYSIS
+-- SUBSCRIPTION APP ANALYSIS
 -- 07_black_friday.sql
 
 -- 01. ANNUAL PLAN PRICING: October, November and December 2024

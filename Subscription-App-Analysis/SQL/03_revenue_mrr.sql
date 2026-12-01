@@ -1,4 +1,4 @@
--- MIDTERM PROJECT: SUBSCRIPTION APP ANALYSIS
+-- SUBSCRIPTION APP ANALYSIS
 -- 03_revenue_mrr.sql
 
 -- 01. REVENUE OVERVIEW: gross revenue, refunds and net revenue

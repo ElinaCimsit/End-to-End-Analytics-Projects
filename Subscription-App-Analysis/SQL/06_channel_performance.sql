@@ -1,4 +1,4 @@
--- MIDTERM PROJECT: SUBSCRIPTION APP ANALYSIS
+-- SUBSCRIPTION APP ANALYSIS
 -- 06_channel_performance.sql
 
 -- 01. CHANNEL PERFORMANCE: monthly acquisition, payment, retention and spend

@@ -1,4 +1,4 @@
--- MIDTERM PROJECT: SUBSCRIPTION APP ANALYSIS
+-- SUBSCRIPTION APP ANALYSIS
 -- 08_facebook_ads_cac.sql
 
 -- 01. FACEBOOK ADS CAC TREND: monthly acquisition cost and channel mix
